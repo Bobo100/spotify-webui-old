@@ -25,7 +25,7 @@ const ListComponent = ({ data, viewType }: ListComponentProps) => {
             })
         })
     }
-    return data.map((item, index) => {
+    return <>{data.map((item, index) => {
         return (
             <div key={`${item.name} ${index}`} className={styles.bottom_item_container}>
                 <div className={styles.bottom_item}>
@@ -58,7 +58,7 @@ const ListComponent = ({ data, viewType }: ListComponentProps) => {
                 }
             </div>
         )
-    })
+    })}</>
 
 }
 

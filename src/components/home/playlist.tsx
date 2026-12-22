@@ -1,6 +1,6 @@
 import { useTheme } from "next-themes";
 import { getThemeClassName } from "@/utils/getThemeClassName";
-import styles from "./playList.module.scss";
+import styles from "./playlist.module.scss";
 import CommonContainer from "./common/commonContainer";
 import httpsUtils from "@/utils/httpsUtils";
 import processUtils from "@/utils/processUtils";
